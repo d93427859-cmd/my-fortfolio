@@ -1,2 +1,2 @@
-# my-fortfolio
+# my-portfolio
 first portfolio
