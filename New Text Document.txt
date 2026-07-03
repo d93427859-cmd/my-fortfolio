@@ -1,0 +1,172 @@
+Act as a Senior Front-End Web Developer, UI/UX Designer, and SEO Expert.
+
+Create a premium, modern, responsive restaurant website using only HTML5, CSS3, JavaScript, and Bootstrap 5.
+
+Generate the project in three separate files:
+1. index.html
+2. style.css
+3. script.js
+
+Restaurant Information:
+- Restaurant Name: [Your Restaurant Name]
+- Tagline: "Fresh Ingredients, Unforgettable Taste"
+- Cuisine: [Indian, Chinese, Italian, Multi-Cuisine, Fast Food, etc.]
+- Location: [Your City]
+- Phone: [Your Phone Number]
+- Email: [Your Email]
+- Opening Hours: [Example: 10:00 AM – 11:00 PM]
+
+Design Requirements:
+- Modern, elegant, and premium restaurant design
+- Fully responsive (Desktop, Tablet, Mobile)
+- Dark and light theme
+- Smooth scrolling
+- Beautiful animations
+- Glassmorphism effects
+- Professional typography using Google Fonts (Poppins)
+- Font Awesome icons
+- SEO-friendly
+- Fast-loading
+- Clean, well-commented code
+
+Color Theme:
+- Primary: #C0392B (Deep Red)
+- Secondary: #2C3E50 (Dark Blue)
+- Accent: #F39C12 (Golden Yellow)
+- Background: #FFF8F0
+- Text: #333333
+
+Website Sections:
+
+1. Sticky Navigation Bar
+- Restaurant Logo
+- Home
+- About
+- Menu
+- Special Offers
+- Gallery
+- Reservations
+- Testimonials
+- Contact
+- Dark Mode Toggle
+
+2. Hero Section
+- Full-screen background image
+- Restaurant name
+- Tagline
+- "View Menu" button
+- "Book a Table" button
+- Animated headline
+
+3. About Us
+- Restaurant story
+- Chef introduction
+- Mission
+- Quality promise
+
+4. Why Choose Us
+- Fresh Ingredients
+- Experienced Chefs
+- Fast Service
+- Hygienic Kitchen
+- Affordable Prices
+- Cozy Atmosphere
+
+5. Menu Section
+Create attractive food cards with:
+- Food image placeholder
+- Food name
+- Description
+- Price
+- Category badges (Veg, Non-Veg, Vegan, Dessert, Drinks)
+- "Order Now" button
+
+Categories:
+- Starters
+- Main Course
+- Biryani
+- Pizza
+- Burgers
+- Pasta
+- Desserts
+- Beverages
+
+6. Chef's Special
+Highlight 4 featured dishes with large images and descriptions.
+
+7. Gallery
+Responsive image gallery with hover effects and lightbox placeholders.
+
+8. Customer Testimonials
+Display customer reviews with:
+- Customer photo placeholder
+- Name
+- Star rating
+- Review text
+
+9. Reservation Section
+Reservation form with:
+- Name
+- Phone
+- Email
+- Date
+- Time
+- Number of Guests
+- Special Requests
+- Book Table button
+
+10. Contact Section
+- Contact form
+- Address
+- Phone
+- Email
+- Business hours
+- Google Maps placeholder
+- Social media icons
+
+11. Footer
+- Quick Links
+- Menu Categories
+- Opening Hours
+- Newsletter Subscription
+- Social Media Links
+- Copyright
+
+JavaScript Features:
+- Sticky navigation
+- Mobile menu
+- Dark/Light mode
+- Scroll animations
+- Image lightbox
+- Form validation
+- Smooth scrolling
+- Back-to-top button
+- Active navigation highlighting
+
+CSS Requirements:
+- CSS Variables
+- Flexbox
+- CSS Grid
+- Hover animations
+- Button animations
+- Card effects
+- Media queries for all screen sizes
+- Clean spacing and consistent typography
+
+SEO Requirements:
+- Meta title
+- Meta description
+- Open Graph tags
+- Semantic HTML5
+- Accessibility (ARIA labels)
+- Optimized heading structure
+
+Output Requirements:
+- Generate complete production-ready code.
+- Separate the code into:
+  - index.html
+  - style.css
+  - script.js
+- Add comments explaining each section.
+- Use placeholder images from https://picsum.photos or clearly marked image placeholders.
+- Make the design look like a premium restaurant website with smooth animations and an elegant user experience.   
